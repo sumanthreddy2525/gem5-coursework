@@ -1,0 +1,96 @@
+
+TABLE A: baseline metrics, nominal point (50 MHz, 0.8 V), 8 kB L1, -O2
+workload      insts    cycles   IPC stall% I-miss% D-miss%    t ms    E uJ  EPI pJ  uA/MHz
+sensor      2128993   3188892  0.67   33.2   0.077   0.115   63.78    61.2    28.8    18.4
+compute     7234544  14633961  0.49   50.6   0.013   0.018  292.68   220.2    30.4    15.5
+memory      2011531   2815608  0.71   28.6   0.075   6.484   56.31   118.8    59.1    19.2
+
+TABLE B: L1 size sweep (I and D each), nominal point
+workload   KB   IPC I-miss% D-miss%    t ms  dyn uJ leak uJ    E uJ      EDP
+sensor      2 0.644   0.109   4.680   66.07   122.8     7.9   130.7   8637.2
+sensor      4 0.667   0.094   0.281   63.83    49.1    10.2    59.4   3789.0  <- lowest energy
+sensor      8 0.668   0.077   0.115   63.78    45.9    15.3    61.2   3905.8
+sensor     16 0.668   0.067   0.104   63.76    45.4    25.5    71.0   4523.5
+sensor     32 0.668   0.064   0.097   63.74    45.2    45.9    91.1   5809.8
+compute     2 0.494   0.018   0.133  293.12   162.4    35.2   197.6  57912.3  <- lowest energy
+compute     4 0.494   0.016   0.022  292.72   150.8    46.8   197.6  57846.2
+compute     8 0.494   0.013   0.018  292.68   150.0    70.2   220.2  64453.8
+compute    16 0.494   0.011   0.016  292.66   149.5   117.1   266.6  78012.2
+compute    32 0.494   0.011   0.015  292.65   149.3   210.7   360.0 105358.0
+memory      2 0.713   0.111   6.553   56.40   107.0     6.8   113.8   6418.7
+memory      4 0.714   0.092   6.515   56.35   106.1     9.0   115.1   6488.1
+memory      8 0.714   0.075   6.484   56.31   105.3    13.5   118.8   6690.2
+memory     16 0.715   0.064   6.473   56.29   104.9    22.5   127.4   7171.3
+memory     32 0.719   0.061   0.445   55.97    45.5    40.3    85.8   4803.1  <- lowest energy
+
+TABLE C: DVFS points, 8 kB L1, -O2 (E = clock-gated task energy)
+workload  point  MHz    V     t ms   IPC  dyn uJ leak uJ    E uJ  EPI pJ    P0 uW   P2 uW
+sensor     high  100  1.0    31.90 0.667    69.5     9.6    79.1    37.1   1248.7   121.7
+sensor      nom   50  0.8    63.78 0.668    45.9    15.3    61.2    28.8    560.7   102.6
+sensor      low   10  0.6   318.82 0.668    27.6    57.4    85.0    39.9    232.5   115.6
+compute    high  100  1.0   146.36 0.494   232.1    43.9   276.0    38.2   1355.9   313.9
+compute     nom   50  0.8   292.68 0.494   150.0    70.2   220.2    30.4    629.2   251.9
+compute     low   10  0.6  1463.33 0.494    86.1   263.4   349.5    48.3    271.1   332.0
+memory     high  100  1.0    28.17 0.714   127.5     8.5   135.9    67.6   1308.1   178.7
+memory      nom   50  0.8    56.31 0.714   105.3    13.5   118.8    59.1    620.9   160.4
+memory      low   10  0.6   281.47 0.715    88.1    50.7   138.7    69.0    293.5   170.9
+
+TABLE D: compiler flags, sensor workload, nominal point, 8 kB L1
+flags       insts    cycles   IPC    t ms    E uJ  EPI pJ
+O1        2149954   3230020 0.666   64.60    61.8    28.8
+O2        2128993   3188892 0.668   63.78    61.2    28.8
+O3        1809655   3063458 0.591   61.27    54.7    30.2
+Os        2237390   3626119 0.617   72.52    65.7    29.4
+O3u       1648823   2542609 0.648   50.85    48.8    29.6
+
+(P0 = no power management, P2 = clock gating + power gating with retention, average over a 1 s wake-up period)
+
+CHECK 1: sensor, nominal, 8 kB, without miss energy = 57.2 uJ (earlier report: 57.2 uJ)
+CHECK 2: dynamic energy nominal/high = 0.64 (theory (0.8/1.0)^2 = 0.64)
+
+TABLE E: retention power (assumed) vs break-even sleep interval, deep sleep better only above E_reload/P_ret
+  P_ret =    10 uW -> break-even wake-up interval =  1.500 s
+  P_ret =    40 uW -> break-even wake-up interval =  0.375 s
+  P_ret =   100 uW -> break-even wake-up interval =  0.150 s
+
+TABLE F: optimisation steps, sensor workload (E = clock-gated task energy; P0/P2 = average power over 1 s)
+step                      MHz    V  kB flag     insts   IPC    t ms    E uJ     EPI      EDP    P0 uW   P2 uW uA/MHz
+0 baseline (earlier)      100  1.0   8   O2   2128993 0.667   31.90    79.1    37.1   2522.7   1248.7   121.7   23.0
+1 + nominal V/f            50  0.8   8   O2   2128993 0.668   63.78    61.2    28.8   3905.8    560.7   102.6   18.4
+2 + 4 kB L1                50  0.8   4   O2   2128993 0.667   63.83    59.4    27.9   3789.0    483.9   100.7   18.4
+3 + -O3 unroll             50  0.8   4  O3u   1648823 0.638   51.66    71.8    43.5   3708.9    501.1   113.6   17.9
+
+FINAL vs BASELINE (sensor):
+  average power, baseline P0 -> final P2 : 1248.7 -> 113.6 uW  (90.9% lower)
+  average power, final without sleep (P0): 501.1 uW; with clock gating only (P1): 269.0 uW
+  task energy, baseline no gating -> final: 87.0 -> 71.8 uJ  (17.5% lower)
+  task time 31.90 -> 51.66 ms (+61.9%), IPC 0.667 -> 0.638
+  energy-delay product 2523 -> 3709 uJ*ms (+47.0%)
+
+TABLE G: DVFS re-check of the final configuration (-O3 unroll, 4 kB L1)
+point                     MHz    V  kB flag     insts   IPC    t ms    E uJ     EPI      EDP    P0 uW   P2 uW uA/MHz
+final config, high        100  1.0   4  O3u   1648823 0.636   25.92    87.0    52.8   2256.3   1165.6   130.0   22.4
+final config, nom          50  0.8   4  O3u   1648823 0.638   51.66    71.8    43.5   3708.9    501.1   113.6   17.9
+final config, low          10  0.6   4  O3u   1648823 0.639  258.00    80.2    48.7  20703.4    195.8   113.4   13.5
+
+TABLE H: optimisation steps, sensor workload, with miss rates
+step                        MHz    V  kB flag     insts   IPC I-miss% D-miss%    t ms    E uJ    EPI      EDP    P0 uW   P2 uW uA/MHz
+0 baseline (earlier)        100  1.0   8   O2   2128993 0.667   0.077   0.115   31.90    79.1   37.1   2522.7   1248.7   121.7   23.0
+1 + nominal V/f              50  0.8   8   O2   2128993 0.668   0.077   0.115   63.78    61.2   28.8   3905.8    560.7   102.6   18.4
+2 + 4 kB L1 (-O2)            50  0.8   4   O2   2128993 0.667   0.094   0.281   63.83    59.4   27.9   3789.0    483.9   100.7   18.4
+3a -O3 unroll, 4 kB (worse)   50  0.8   4  O3u   1648823 0.638   0.188   1.271   51.66    71.8   43.5   3708.9    501.1   113.6   17.9
+3b -O3 unroll, 8 kB (final)   50  0.8   8  O3u   1648823 0.648   0.157   0.087   50.85    48.8   29.6   2483.0    554.3    90.7   18.1
+
+FINAL (-O3 -funroll-loops, 8 kB L1, 50 MHz / 0.8 V) vs BASELINE (-O2, 8 kB, 100 MHz / 1.0 V):
+  average power, baseline P0 -> final P2 : 1248.7 -> 90.7 uW  (92.7% lower)
+  average power, final P0 / P1 / P2      : 554.3 / 322.2 / 90.7 uW
+  task energy, baseline no gating -> final: 87.0 -> 48.8 uJ  (43.9% lower)
+  task energy, baseline clock-gated -> final: 79.1 -> 48.8 uJ  (38.2% lower)
+  task time 31.90 -> 50.85 ms (+59.4%), IPC 0.667 -> 0.648
+  energy per instruction 37.1 -> 29.6 pJ; energy-delay product 2523 -> 2483 uJ*ms (-1.6%)
+
+TABLE I: DVFS re-check of the final configuration (-O3 unroll, 8 kB L1)
+step                        MHz    V  kB flag     insts   IPC I-miss% D-miss%    t ms    E uJ    EPI      EDP    P0 uW   P2 uW uA/MHz
+final config, high          100  1.0   8  O3u   1648823 0.648   0.158   0.087   25.44    62.6   37.9   1591.6   1238.7   105.5   22.6
+final config, nom            50  0.8   8  O3u   1648823 0.648   0.157   0.087   50.85    48.8   29.6   2483.0    554.3    90.7   18.1
+final config, low            10  0.6   8  O3u   1648823 0.649   0.158   0.087  254.19    68.2   41.3  17326.1    229.0   101.5   13.6

@@ -1,0 +1,26 @@
+sensor_O2_nom_2k exit=0 beats=1800
+sensor_O2_nom_4k exit=0 beats=1800
+sensor_O2_nom_8k exit=0 beats=1800
+sensor_O2_nom_16k exit=0 beats=1800
+sensor_O2_nom_32k exit=0 beats=1800
+compute_O2_nom_2k exit=0 chk=-33875
+compute_O2_nom_4k exit=0 chk=-33875
+compute_O2_nom_8k exit=0 chk=-33875
+compute_O2_nom_16k exit=0 chk=-33875
+compute_O2_nom_32k exit=0 chk=-33875
+memory_O2_nom_2k exit=0 sum=126901560 max=1023
+memory_O2_nom_4k exit=0 sum=126901560 max=1023
+memory_O2_nom_8k exit=0 sum=126901560 max=1023
+memory_O2_nom_16k exit=0 sum=126901560 max=1023
+memory_O2_nom_32k exit=0 sum=126901560 max=1023
+sensor_O2_high_8k exit=0 beats=1800
+sensor_O2_low_8k exit=0 beats=1800
+compute_O2_high_8k exit=0 chk=-33875
+compute_O2_low_8k exit=0 chk=-33875
+memory_O2_high_8k exit=0 sum=126901560 max=1023
+memory_O2_low_8k exit=0 sum=126901560 max=1023
+sensor_O1_nom_8k exit=0 beats=1800
+sensor_O3_nom_8k exit=0 beats=1800
+sensor_Os_nom_8k exit=0 beats=1800
+sensor_O3u_nom_8k exit=0 beats=1800
+ALL DONE
