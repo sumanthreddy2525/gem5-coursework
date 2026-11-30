@@ -1,0 +1,356 @@
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+warn: Base 10 memory/cache size 32kB will be cast to base 2 size 32KiB.
+Global frequency set at 1000000000000 ticks per second
+warn: rounding error > tolerance
+    58.207661 rounded to 58
+warn: rounding error > tolerance
+    58.207661 rounded to 58
+warn: No dot file generated. Please install pydot to generate the dot file and pdf.
+warn: rounding error > tolerance
+    58.207661 rounded to 58
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+      0: system.cpu0: Constructing CPU with id 0, socket id 0
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+      0: system.cpu1: Constructing CPU with id 1, socket id 0
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+      0: system.cpu2: Constructing CPU with id 2, socket id 0
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+      0: system.cpu3: Constructing CPU with id 3, socket id 0
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+      0: system.cpu4: Constructing CPU with id 4, socket id 0
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+      0: system.cpu5: Constructing CPU with id 5, socket id 0
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+      0: system.cpu6: Constructing CPU with id 6, socket id 0
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+      0: system.cpu7: Constructing CPU with id 7, socket id 0
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+src/base/socket.cc:249: info: system.remote_gdb: Listening for connections on port 7000
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Nov 15 2026 17:33:11
+gem5 started Nov 27 2026 21:57:34
+gem5 executing on chalmohanranga, pid 40940
+command line: build/ARM/gem5.opt --debug-flags=SyscallAll -d phase6/out/dbg8 phase6/mt.py --binary phase6/bin/daxpy_spin --threads 8 --n 16384 --reps 40 --op 1 --issue 6
+
+=== Assignment 6 shared-memory model ===
+Cores: 8 x ArmMinorCPU (single-issue in-order) at 1GHz
+FloatSimdFU: opLat = 1  issueLat = 6
+L1 I/D: 32kB each per core, no L2; memory 30ns 16GiB/s
+Workload: daxpy N = 16384  reps = 40
+========================================
+Beginning simulation!
+5889000: system.cpu0: T0 : syscall Calling brk(0)...
+5889000: system.cpu0: T0 : syscall Returned 4739072.
+5957000: system.cpu0: T0 : syscall Calling brk(4741248)...
+5957000: system.cpu0: T0 : syscall brk: break point changed to: 0X485880
+5957000: system.cpu0: T0 : syscall Returned 4741248.
+7945000: system.cpu0: T0 : syscall Calling set_tls(4740352)...
+7945000: system.cpu0: T0 : syscall Returned 0.
+8076000: system.cpu0: T0 : syscall Calling set_tid_address(4739648)...
+8076000: system.cpu0: T0 : syscall Returned 100.
+8176000: system.cpu0: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+8176000: system.cpu0: T0 : syscall Returned 0.
+8474000: system.cpu0: T0 : syscall Calling sys_rseq)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall sys_rseq(...)
+8474000: system.cpu0: T0 : syscall Returned 0.
+10816000: system.cpu0: T0 : syscall Calling getrlimit(3, 0xbefffeac)...
+10816000: system.cpu0: T0 : syscall Returned 0.
+12003000: system.cpu0: T0 : syscall Calling getrandom(4733876, 4, 1)...
+12003000: system.cpu0: T0 : syscall Returned 4.
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+15668000: system.cpu0: T0 : syscall Calling readlinkat(-100, 364480, 3204443736, 4096)...
+src/sim/syscall_emul.hh:1123: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+      Returning '/home/sadudoodla/gem5/phase6/bin/daxpy_spin'
+15668000: system.cpu0: T0 : syscall Returned 43.
+17956000: system.cpu0: T0 : syscall Calling brk(0)...
+17956000: system.cpu0: T0 : syscall Returned 4741248.
+18078000: system.cpu0: T0 : syscall Calling brk(4876416)...
+18078000: system.cpu0: T0 : syscall brk: break point changed to: 0X4A6880
+18078000: system.cpu0: T0 : syscall Returned 4876416.
+18651000: system.cpu0: T0 : syscall Calling brk(4878336)...
+18651000: system.cpu0: T0 : syscall brk: break point changed to: 0X4A7000
+18651000: system.cpu0: T0 : syscall Returned 4878336.
+25823000: system.cpu0: T0 : syscall Calling mprotect)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+25823000: system.cpu0: T0 : syscall Returned 0.
+31899000: system.cpu0: T0 : syscall Calling rt_sigaction)...
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigaction(...)
+      (further warnings will be suppressed)
+31899000: system.cpu0: T0 : syscall Returned 0.
+32065000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+src/sim/syscall_emul.cc:97: warn: ignoring syscall rt_sigprocmask(...)
+      (further warnings will be suppressed)
+32065000: system.cpu0: T0 : syscall Returned 0.
+32945000: system.cpu0: T0 : syscall Calling mmap2(0, 8392704, 3, 131106, -1, 0)...
+32945000: system.cpu0: T0 : syscall  mmap range is 0x3f7ff000 - 0x3fffffff
+32945000: system.cpu0: T0 : syscall Returned 1065349120.
+33042000: system.cpu0: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+33042000: system.cpu0: T0 : syscall Returned 0.
+36800000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+36800000: system.cpu0: T0 : syscall Returned 0.
+37402000: system.cpu0: T0 : syscall Calling clone3(0xbefffbb8, 4611676810017594821)...
+37402000: global: Doing clone. pid: 0x3ffff808, ctid: 0x3ffff9c0, tls: 0x3ffffc80 flags: 0x3d0f00, stack: 0x3ffff2c0
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+37402000: system.cpu0: T0 : syscall Returned 101.
+37682000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+37682000: system.cpu0: T0 : syscall Returned 0.
+38289000: system.cpu0: T0 : syscall Calling mmap2(0, 8392704, 3, 131106, -1, 0)...
+38289000: system.cpu0: T0 : syscall  mmap range is 0x3effe000 - 0x3f7fefff
+38289000: system.cpu0: T0 : syscall Returned 1056956416.
+38355000: system.cpu0: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+38355000: system.cpu0: T0 : syscall Returned 0.
+40154000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+40154000: system.cpu0: T0 : syscall Returned 0.
+40421000: system.cpu0: T0 : syscall Calling clone3(0xbefffbb8, 4575630420812586437)...
+40421000: global: Doing clone. pid: 0x3f7fe808, ctid: 0x3f7fe9c0, tls: 0x3f7fec80 flags: 0x3d0f00, stack: 0x3f7fe2c0
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+40421000: system.cpu0: T0 : syscall Returned 102.
+40561000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+40561000: system.cpu0: T0 : syscall Returned 0.
+41107000: system.cpu0: T0 : syscall Calling mmap2(0, 8392704, 3, 131106, -1, 0)...
+41107000: system.cpu0: T0 : syscall  mmap range is 0x3e7fd000 - 0x3effdfff
+41107000: system.cpu0: T0 : syscall Returned 1048563712.
+41173000: system.cpu0: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+41173000: system.cpu0: T0 : syscall Returned 0.
+42874000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+42874000: system.cpu0: T0 : syscall Returned 0.
+43152000: system.cpu0: T0 : syscall Calling clone3(0xbefffbb8, 4539584031607578053)...
+43152000: global: Doing clone. pid: 0x3effd808, ctid: 0x3effd9c0, tls: 0x3effdc80 flags: 0x3d0f00, stack: 0x3effd2c0
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+43152000: system.cpu0: T0 : syscall Returned 103.
+43169000: system.cpu1: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+43169000: system.cpu1: T0 : syscall Returned 0.
+43289000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+43289000: system.cpu0: T0 : syscall Returned 0.
+43737000: system.cpu1: T0 : syscall Calling rt_sigprocmask)...
+43737000: system.cpu1: T0 : syscall Returned 0.
+43830000: system.cpu0: T0 : syscall Calling mmap2(0, 8392704, 3, 131106, -1, 0)...
+43830000: system.cpu0: T0 : syscall  mmap range is 0x3dffc000 - 0x3e7fcfff
+43830000: system.cpu0: T0 : syscall Returned 1040171008.
+43896000: system.cpu0: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+43896000: system.cpu0: T0 : syscall Returned 0.
+45617000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+45617000: system.cpu0: T0 : syscall Returned 0.
+45880000: system.cpu0: T0 : syscall Calling clone3(0xbefffbb8, 4503537642402569669)...
+45880000: global: Doing clone. pid: 0x3e7fc808, ctid: 0x3e7fc9c0, tls: 0x3e7fcc80 flags: 0x3d0f00, stack: 0x3e7fc2c0
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+45880000: system.cpu0: T0 : syscall Returned 104.
+45960000: system.cpu2: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+45960000: system.cpu2: T0 : syscall Returned 0.
+46021000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+46021000: system.cpu0: T0 : syscall Returned 0.
+46531000: system.cpu2: T0 : syscall Calling rt_sigprocmask)...
+46531000: system.cpu2: T0 : syscall Returned 0.
+46641000: system.cpu0: T0 : syscall Calling mmap2(0, 8392704, 3, 131106, -1, 0)...
+46641000: system.cpu0: T0 : syscall  mmap range is 0x3d7fb000 - 0x3dffbfff
+46641000: system.cpu0: T0 : syscall Returned 1031778304.
+46707000: system.cpu0: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+46707000: system.cpu0: T0 : syscall Returned 0.
+48435000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+48435000: system.cpu0: T0 : syscall Returned 0.
+48698000: system.cpu0: T0 : syscall Calling clone3(0xbefffbb8, 4467491253197561285)...
+48698000: global: Doing clone. pid: 0x3dffb808, ctid: 0x3dffb9c0, tls: 0x3dffbc80 flags: 0x3d0f00, stack: 0x3dffb2c0
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+48698000: system.cpu0: T0 : syscall Returned 105.
+48731000: system.cpu3: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+48731000: system.cpu3: T0 : syscall Returned 0.
+48833000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+48833000: system.cpu0: T0 : syscall Returned 0.
+49301000: system.cpu3: T0 : syscall Calling rt_sigprocmask)...
+49301000: system.cpu3: T0 : syscall Returned 0.
+49401000: system.cpu0: T0 : syscall Calling mmap2(0, 8392704, 3, 131106, -1, 0)...
+49401000: system.cpu0: T0 : syscall  mmap range is 0x3cffa000 - 0x3d7fafff
+49401000: system.cpu0: T0 : syscall Returned 1023385600.
+49467000: system.cpu0: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+49467000: system.cpu0: T0 : syscall Returned 0.
+51223000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+51223000: system.cpu0: T0 : syscall Returned 0.
+51460000: system.cpu4: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+51460000: system.cpu4: T0 : syscall Returned 0.
+51486000: system.cpu0: T0 : syscall Calling clone3(0xbefffbb8, 4431444863992552901)...
+51486000: global: Doing clone. pid: 0x3d7fa808, ctid: 0x3d7fa9c0, tls: 0x3d7fac80 flags: 0x3d0f00, stack: 0x3d7fa2c0
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+51486000: system.cpu0: T0 : syscall Returned 106.
+51621000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+51621000: system.cpu0: T0 : syscall Returned 0.
+52031000: system.cpu4: T0 : syscall Calling rt_sigprocmask)...
+52031000: system.cpu4: T0 : syscall Returned 0.
+52173000: system.cpu0: T0 : syscall Calling mmap2(0, 8392704, 3, 131106, -1, 0)...
+52173000: system.cpu0: T0 : syscall  mmap range is 0x3c7f9000 - 0x3cff9fff
+52173000: system.cpu0: T0 : syscall Returned 1014992896.
+52239000: system.cpu0: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+52239000: system.cpu0: T0 : syscall Returned 0.
+53882000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+53882000: system.cpu0: T0 : syscall Returned 0.
+54145000: system.cpu0: T0 : syscall Calling clone3(0xbefffbb8, 4395398474787544517)...
+54145000: global: Doing clone. pid: 0x3cff9808, ctid: 0x3cff99c0, tls: 0x3cff9c80 flags: 0x3d0f00, stack: 0x3cff92c0
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+src/arch/arm/isa.cc:1437: warn: User mode does not have SPSR
+54145000: system.cpu0: T0 : syscall Returned 107.
+54280000: system.cpu0: T0 : syscall Calling rt_sigprocmask)...
+54280000: system.cpu0: T0 : syscall Returned 0.
+54291000: system.cpu5: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+54291000: system.cpu5: T0 : syscall Returned 0.
+54870000: system.cpu5: T0 : syscall Calling rt_sigprocmask)...
+54870000: system.cpu5: T0 : syscall Returned 0.
+57063000: system.cpu6: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+57063000: system.cpu6: T0 : syscall Returned 0.
+57638000: system.cpu6: T0 : syscall Calling rt_sigprocmask)...
+57638000: system.cpu6: T0 : syscall Returned 0.
+59727000: system.cpu7: T0 : syscall Calling set_robust_list)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+59727000: system.cpu7: T0 : syscall Returned 0.
+60308000: system.cpu7: T0 : syscall Calling rt_sigprocmask)...
+60308000: system.cpu7: T0 : syscall Returned 0.
+1186994000: system.cpu2: T0 : syscall Calling rt_sigprocmask)...
+1186994000: system.cpu2: T0 : syscall Returned 0.
+1187030000: system.cpu4: T0 : syscall Calling rt_sigprocmask)...
+1187030000: system.cpu4: T0 : syscall Returned 0.
+1187062000: system.cpu7: T0 : syscall Calling rt_sigprocmask)...
+1187062000: system.cpu7: T0 : syscall Returned 0.
+1187125000: system.cpu6: T0 : syscall Calling rt_sigprocmask)...
+1187125000: system.cpu6: T0 : syscall Returned 0.
+1187145000: system.cpu5: T0 : syscall Calling rt_sigprocmask)...
+1187145000: system.cpu5: T0 : syscall Returned 0.
+1187245000: system.cpu3: T0 : syscall Calling rt_sigprocmask)...
+1187245000: system.cpu3: T0 : syscall Returned 0.
+1187689000: system.cpu2: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+1187689000: system.cpu2: T0 : syscall Returned 0.
+1187697000: system.cpu7: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+1187697000: system.cpu7: T0 : syscall Returned 0.
+1187726000: system.cpu4: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+1187726000: system.cpu4: T0 : syscall Returned 0.
+1187847000: system.cpu6: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+1187847000: system.cpu6: T0 : syscall Returned 0.
+1187852000: system.cpu5: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+1187852000: system.cpu5: T0 : syscall Returned 0.
+1187915000: system.cpu3: T0 : syscall Calling madvise)...
+src/sim/syscall_emul.cc:86: warn: ignoring syscall madvise(...)
+1187915000: system.cpu3: T0 : syscall Returned 0.
+1188564000: system.cpu7: T0 : syscall Calling futex(4734548, 128, 2, 0, 4734548, 1)...
+1188564000: system.cpu7: T0 : syscall Returned 0.
+1188637000: system.cpu5: T0 : syscall Calling futex(4734548, 128, 2, 0, 4734548, 1040169404)...
+1188637000: system.cpu5: T0 : syscall Returned 0.
+1188670000: system.cpu3: T0 : syscall Calling futex(4734548, 128, 2, 0, 4734548, 1056954812)...
+1188670000: system.cpu3: T0 : syscall Returned 0.
+1188673000: system.cpu2: T0 : syscall Calling futex(4734548, 129, 1, 0, 1056956416, 1065347516)...
+1188673000: system.cpu2: T0 : syscall Returned 1.
+1188744000: system.cpu6: T0 : syscall Calling futex(4734548, 128, 2, 0, 4734548, 1031776700)...
+1188744000: system.cpu6: T0 : syscall Returned 0.
+1188768000: system.cpu7: T0 : syscall Calling futex(4734548, 128, 2, 0, 4734548, 1)...
+1188768000: system.cpu7: T0 : syscall Returned 0.
+src/cpu/minor/execute.cc:973: panic: We should never hit the case where we try to commit from a suspended thread as the streamSeqNum should not match
+Memory Usage: 785784 KBytes
+Panic at tick 1188771000
+Program aborted at tick 1188771000
+--- BEGIN LIBC BACKTRACE ---
+build/ARM/gem5.opt(_ZN4gem515print_backtraceEv+0x2b) [0x595e45c4a04b]
+build/ARM/gem5.opt(_ZN4gem512abortHandlerEi+0x4c) [0x595e45c88b5c]
+/usr/lib/x86_64-linux-gnu/libc.so.6(+0x45cb0) [0x7e8d5f845cb0]
+/usr/lib/x86_64-linux-gnu/libc.so.6(pthread_kill+0x11c) [0x7e8d5f8a616c]
+/usr/lib/x86_64-linux-gnu/libc.so.6(gsignal+0x1e) [0x7e8d5f845b7e]
+/usr/lib/x86_64-linux-gnu/libc.so.6(abort+0x27) [0x7e8d5f8288ec]
+build/ARM/gem5.opt(+0x17cb9f5) [0x595e432599f5]
+build/ARM/gem5.opt(_ZN4gem55minor7Execute10commitInstENS_14RefCountingPtrINS0_12MinorDynInstEEEbRNS0_10BranchDataERSt10shared_ptrINS_9FaultBaseEERbSB_+0x3ec) [0x595e453172dc]
+build/ARM/gem5.opt(_ZN4gem55minor7Execute6commitEsbbRNS0_10BranchDataE+0x3342) [0x595e4531b262]
+build/ARM/gem5.opt(_ZN4gem55minor7Execute8evaluateEv+0x979) [0x595e4531d129]
+build/ARM/gem5.opt(_ZN4gem55minor8Pipeline8evaluateEv+0xf6) [0x595e45368766]
+build/ARM/gem5.opt(+0x4262c78) [0x595e45cf0c78]
+build/ARM/gem5.opt(_ZN4gem510EventQueue10serviceOneEv+0x110) [0x595e45c6ff70]
+build/ARM/gem5.opt(_ZN4gem59doSimLoopEPNS_10EventQueueE+0x78) [0x595e45cdd988]
+build/ARM/gem5.opt(_ZN4gem58simulateEm+0x2a4) [0x595e45cde134]
+build/ARM/gem5.opt(+0x41a273c) [0x595e45c3073c]
+build/ARM/gem5.opt(+0x1703d74) [0x595e43191d74]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(+0x18d105) [0x7e8d6078d105]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(PyObject_Call+0xab) [0x7e8d607271bb]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(_PyEval_EvalFrameDefault+0x681f) [0x7e8d6088725f]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(+0x2941a5) [0x7e8d608941a5]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(PyEval_EvalCode+0xd6) [0x7e8d608791c6]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(+0x27a819) [0x7e8d6087a819]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(PyObject_Vectorcall+0x5e) [0x7e8d60724cde]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(_PyEval_EvalFrameDefault+0x4fa0) [0x7e8d608859e0]
+/usr/lib/x86_64-linux-gnu/libpython3.14.so.1.0(+0x2940f7) [0x7e8d608940f7]
+build/ARM/gem5.opt(+0x4177684) [0x595e45c05684]
+build/ARM/gem5.opt(main+0x22b) [0x595e4315a5bb]
+/usr/lib/x86_64-linux-gnu/libc.so.6(+0x2a601) [0x7e8d5f82a601]
+/usr/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x88) [0x7e8d5f82a718]
+build/ARM/gem5.opt(_start+0x25) [0x595e43166f65]
+--- END LIBC BACKTRACE ---
+For more info on how to address this issue, please visit https://www.gem5.org/documentation/general_docs/common-errors/ 
+

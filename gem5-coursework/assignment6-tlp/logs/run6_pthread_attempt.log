@@ -1,0 +1,73 @@
+phase6/run6.sh: line 6: 41150 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op1_is6_t4_n16384 exit=134 WRONG 
+phase6/run6.sh: line 6: 41156 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op1_is6_t8_n16384 exit=134 WRONG 
+op1_is6_t1_n16384 exit=0 OK T=1 N=16384 REPS=40 sum=5930286
+op1_is6_t2_n16384 exit=0 OK T=2 N=16384 REPS=40 sum=5930286
+op2_is5_t1_n16384 exit=0 OK T=1 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41262 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op2_is5_t4_n16384 exit=134 WRONG 
+op2_is5_t2_n16384 exit=0 OK T=2 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41275 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op2_is5_t8_n16384 exit=134 WRONG 
+phase6/run6.sh: line 6: 41325 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op3_is4_t4_n16384 exit=134 WRONG 
+phase6/run6.sh: line 6: 41339 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op3_is4_t8_n16384 exit=134 WRONG 
+op3_is4_t1_n16384 exit=0 OK T=1 N=16384 REPS=40 sum=5930286
+op3_is4_t2_n16384 exit=0 OK T=2 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41434 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op4_is3_t4_n16384 exit=134 WRONG 
+op4_is3_t1_n16384 exit=0 OK T=1 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41451 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op4_is3_t8_n16384 exit=134 WRONG 
+op4_is3_t2_n16384 exit=0 OK T=2 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41510 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op5_is2_t4_n16384 exit=134 WRONG 
+phase6/run6.sh: line 6: 41528 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op5_is2_t8_n16384 exit=134 WRONG 
+op5_is2_t1_n16384 exit=0 OK T=1 N=16384 REPS=40 sum=5930286
+op5_is2_t2_n16384 exit=0 OK T=2 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41609 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op6_is1_t4_n16384 exit=134 WRONG 
+op6_is1_t1_n16384 exit=0 OK T=1 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41632 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op6_is1_t8_n16384 exit=134 WRONG 
+op6_is1_t2_n16384 exit=0 OK T=2 N=16384 REPS=40 sum=5930286
+phase6/run6.sh: line 6: 41690 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op1_is6_t4_n65536 exit=134 WRONG 
+phase6/run6.sh: line 6: 41719 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op1_is6_t8_n65536 exit=134 WRONG 
+op1_is6_t1_n65536 exit=0 OK T=1 N=65536 REPS=10 sum=6029160
+op1_is6_t2_n65536 exit=0 OK T=2 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 41818 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op2_is5_t4_n65536 exit=134 WRONG 
+op2_is5_t1_n65536 exit=0 OK T=1 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 41847 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op2_is5_t8_n65536 exit=134 WRONG 
+op2_is5_t2_n65536 exit=0 OK T=2 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 41930 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op3_is4_t4_n65536 exit=134 WRONG 
+phase6/run6.sh: line 6: 41959 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op3_is4_t8_n65536 exit=134 WRONG 
+op3_is4_t1_n65536 exit=0 OK T=1 N=65536 REPS=10 sum=6029160
+op3_is4_t2_n65536 exit=0 OK T=2 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 42046 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op4_is3_t4_n65536 exit=134 WRONG 
+op4_is3_t1_n65536 exit=0 OK T=1 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 42084 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op4_is3_t8_n65536 exit=134 WRONG 
+op4_is3_t2_n65536 exit=0 OK T=2 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 42163 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op5_is2_t4_n65536 exit=134 WRONG 
+op5_is2_t1_n65536 exit=0 OK T=1 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 42193 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op5_is2_t8_n65536 exit=134 WRONG 
+op5_is2_t2_n65536 exit=0 OK T=2 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 42270 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op6_is1_t4_n65536 exit=134 WRONG 
+op6_is1_t1_n65536 exit=0 OK T=1 N=65536 REPS=10 sum=6029160
+phase6/run6.sh: line 6: 42304 Aborted                    $G -d phase6/out/$1 phase6/mt.py --binary $BIN --threads $2 --n $3 --reps $4 --op $5 --issue $6 > phase6/out_$1.log 2>&1
+op6_is1_t8_n65536 exit=134 WRONG 
+op6_is1_t2_n65536 exit=0 OK T=2 N=65536 REPS=10 sum=6029160
+ALL DONE
